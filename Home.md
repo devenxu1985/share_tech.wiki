@@ -1,1 +1,2 @@
-Welcome to the share_tech wiki!
+WIKI HOME
+
